@@ -1,0 +1,37 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@hookform/resolvers": "^5.2.1",
+    "@mui/icons-material": "^7.3.1",
+    "@mui/material": "^7.3.1",
+    "@mui/x-date-pickers": "^8.10.2",
+    "@replit/database": "^3.0.1",
+    "concurrently": "^9.2.0",
+    "critters": "^0.0.23",
+    "date-fns": "^4.1.0",
+    "dayjs": "^1.11.13",
+    "electron": "^37.3.1",
+    "next": "^15.5.0",
+    "papaparse": "^5.5.3",
+    "pg": "^8.16.3",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-hook-form": "^7.62.0",
+    "react-hot-toast": "^2.6.0",
+    "react-scripts": "^5.0.1",
+    "recharts": "^3.1.2",
+    "wait-on": "^8.0.4",
+    "zod": "^4.0.17"
+  }
+}
